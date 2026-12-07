@@ -2,6 +2,10 @@
 
 # Laravel Go Demio
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-demio?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-demio/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-demio/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-demio/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-demio?style=flat-square)](LICENSE.md)
+
 Demio API v1 client for [Laravel for Go](https://go.laravel.com): webinar events and dates, registrations and participants.
 
 Go port of [jeffersongoncalves/laravel-demio](https://github.com/jeffersongoncalves/laravel-demio). A 401 is `demio.ErrAuthentication`; any other refused call is a `*demio.APIError` (the body's `message` or `error`, the status and the whole body) instead of a `null`.
